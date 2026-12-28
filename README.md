@@ -1,12 +1,23 @@
-# Publikator Releases
+# Публикатор Electron для Windows x64
 
-Public distribution repository. No application source code, customer data or credentials.
+[Скачать установщик 0.3.212](https://github.com/stels5775/publikator-releases/releases/download/electron-v0.3.212/Publikator-Electron-r212-Setup.exe) · [Скачать контрольную сумму](https://github.com/stels5775/publikator-releases/releases/download/electron-v0.3.212/Publikator-Electron-r212-Setup.exe.sha256) · [Все выпуски](https://github.com/stels5775/publikator-releases/releases)
 
-Status: design only; no approved release yet.
+Для скачивания и проверки обновлений учётная запись GitHub не требуется.
 
-- `docs/architecture.md`: proposed architecture and security policy.
-- `tasks/UPD-01-UPD-04.md`: local Codex audit and implementation design task.
-- `channels/`: signed channel pointers, to be created only after acceptance.
-- GitHub Releases: versioned installer assets, not committed binaries.
+## Первая установка или переход с прежней 0.3.212
 
-Do not publish installers or change production version 0.3.210 without explicit release approval. No paid infrastructure. Anonymous downloads; authenticated publishing only. Public files must contain no internal operational details or secrets.
+Если у вас уже стоит 0.3.212 без проверки обновлений через GitHub, один раз установите эту редакцию вручную поверх прежней. Номер версии останется тем же.
+
+1. Сохраните изменения, дождитесь завершения загрузок, закройте Публикатор и сделайте резервную копию данных.
+2. Скачайте установщик по ссылке выше. У него нет подписи Windows Authenticode. Сверьте SHA-256 файла с контрольной суммой, полученной от издателя по доверенному каналу. При несовпадении не запускайте файл.
+3. Запустите мастер установки. После завершения откройте Публикатор через ярлык и проверьте проекты и очередь.
+
+## Как получать следующие версии
+
+В разделе «Версии и обновления» нажмите «Проверить обновления». Если доступна более новая версия, выберите «Скачать обновление». После проверки файла нажмите «Установить после выхода» и подтвердите выбор. Закройте приложение, когда закончите работу. После резервного копирования откроется мастер установки.
+
+При обрыве связи повторите проверку позже. Если программа сообщает об ошибке подписи или контрольной суммы, обратитесь к издателю.
+
+## О репозитории
+
+Установщики находятся в GitHub Releases. Сведения о доступной версии публикуются в [подписанном файле канала Electron](channels/electron/stable.json). Файлы [архитектуры](docs/architecture.md) и [задач](tasks/UPD-01-UPD-04.md) описывают первоначальный проект системы обновлений.
